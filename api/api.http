@@ -1,0 +1,21 @@
+@api_HostAddress = http://localhost:5298/api
+
+GET {{api_HostAddress}}/stock/
+Accept: application/json
+
+###
+GET {{api_HostAddress}}/stock/1
+Accept: application/json
+
+###
+POST {{api_HostAddress}}/stock/
+Content-Type: application/json
+
+{
+  "symbol": "string",
+  "companyName": "string",
+  "purchase": 0,
+  "lastDiv": 0,
+  "industry": "string",
+  "marketCap": 0
+}
